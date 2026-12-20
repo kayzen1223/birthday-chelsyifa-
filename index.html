@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Chelsyifa ♡</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #17152b;
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+section {
+  min-height: 100vh;
+  padding: 55px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero {
+  background: linear-gradient(145deg,#17152b,#58345f,#b36a91);
+}
+
+h1 {
+  font-size: 38px;
+  color: #ffd6ec;
+  margin: 20px 0;
+}
+
+h2 {
+  color: #ffd6ec;
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.8;
+  max-width: 500px;
+}
+
+.heart {
+  font-size: 65px;
+  animation: beat 1.3s infinite;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.2); }
+}
+
+.stars {
+  font-size: 25px;
+  color: #ffe5f5;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  to { opacity: .3; }
+}
+
+button {
+  background: #f5b6d4;
+  color: #492943;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 30px;
+  margin: 20px 0;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(.95);
+}
+
+.content {
+  background: linear-gradient(160deg,#241b3b,#553457);
+}
+
+.countdown {
+  color: #ffd6ec;
+  font-size: 20px;
+  margin: 25px 0;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  width: 100%;
+  max-width: 430px;
+  margin-top: 25px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 2px solid #f6c6df;
+}
+
+.letter {
+  display: none;
+  background: #fff0f6;
+  color: #603d58;
+  padding: 25px;
+  border-radius: 18px;
+  max-width: 450px;
+  line-height: 1.9;
+  text-align: left;
+  animation: appear 1s;
+}
+
+.letter h2 {
+  color: #a34e7a;
+  text-align: center;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+footer {
+  padding: 30px;
+  background: #17152b;
+  color: #ffd6ec;
+}
+
+.floating {
+  position: fixed;
+  pointer-events: none;
+  animation: floatUp 6s linear forwards;
+  z-index: 10;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(100vh);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-10vh);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="stars">✦ ✧ ✦ ✧ ✦</div>
+
+  <div class="heart">♡</div>
+
+  <p>Sebuah dunia kecil yang kubuat khusus untukmu</p>
+
+  <h1>Happy Birthday!</h1>
+
+  <h2>Chelsyifa Arzelia Thalib</h2>
+
+  <p>Ada sesuatu yang ingin aku tunjukkan...</p>
+
+  <button onclick="document.getElementById('birthday').scrollIntoView({behavior:'smooth'})">
+    Buka Kejutan ♡
+  </button>
+</section>
+
+<section class="content" id="birthday">
+  <div class="heart">💗</div>
+
+  <h2>Selamat Ulang Tahun!</h2>
+
+  <p>
+    hayy sayangg.. hari ini hari special karna hari ini
+    ada yang bertambah umur.
+    yapp
+    hari ini tepat 23 februari 2027
+    adalah ulang tahun ke 15 kamu
+  </p>
+
+  <div class="countdown" id="countdown"></div>
+
+  <button onclick="toggleMusic()" id="musicButton">
+    ♫ Putar Musik
+  </button>
+
+  <audio id="music" loop>
+    <source src="assets/monokrom.mp3" type="audio/mpeg">
+  </audio>
+</section>
+
+<section class="content">
+  <div class="heart">📸</div>
+
+  <h2>Our Little Memories</h2>
+
+  <p>
+    Kenangan kecil yang ingin selalu
+    kusimpan dan ingat.
+  </p>
+
+  <div class="gallery">
+    <img src="assets/foto1.jpg" alt="Kenangan 1">
+    <img src="assets/foto2.jpg" alt="Kenangan 2">
+    <img src="assets/foto3.jpg" alt="Kenangan 3">
+    <img src="assets/foto4.jpg" alt="Kenangan 4">
+  </div>
+</section>
+
+<section class="content">
+  <div class="heart">💌</div>
+
+  <h2>A Letter For You</h2>
+
+  <p>
+    Ada sebuah surat kecil yang
+    ingin kusampaikan kepadamu.
+  </p>
+
+  <button onclick="openLetter()">
+    Buka Suratku ♡
+  </button>
+
+  <div class="letter" id="letter">
+    <h2>Untuk Chelsyifa ♡</h2>
+
+    <p>
+      Hai, seseorang yang sangat spesial.
+    </p>
+
+    <p>
+      selamat ulang tahun kepada
+      sayang ku chelsyifa arzelia Thalib.
+      semoga di umur kamu yang 15 ini bisa lebih baik lagi,
+      semoga panjang umur dan sehat selalu,
+      semoga impian kamu bisa terwujud.
+      
+    </p>
+  
+    <p>
+      terimakasih sayangg karna 
+      telah hadir di hidup aku,
+      aku beruntung banget 
+      di kehidupan yang cuma sekali ini
+      aku bisa punya pasangan kayak kamu,
+      aku bener bener sayangg kamu.
+    </p>
+    
+    <p>
+      aku harap kedepannya hubungan kita
+      bisa lebih baik lagi yah,
+      aku berharap hubungan ini
+      sampai selamanya.
+    </p>
+    
+    <p>
+      kamu jangan telat makan yah,
+      jangan minum minuman bersoda mulu,
+      jangan minum kopi mulu,
+      jangan lupa makan nasi,
+      hidup sehat yahh.
+    </p>
+    
+    <p>
+      Sekali lagi, selamat ulang tahun.
+      I LOVE YOU SAYANGG. ♡
+    </p>
+
+    <p style="text-align:right">
+      Dengan penuh kasih,<br>
+      ZAKY
+    </p>
+  </div>
+</section>
+
+<footer>
+  Dibuat dengan penuh cinta ♡<br>
+  Khusus untuk Chelsyifa Arzelia Thalib.
+</footer>
+
+<script>
+const music = document.getElementById("music");
+
+function toggleMusic() {
+  const button = document.getElementById("musicButton");
+
+  if (music.paused) {
+    music.play();
+    button.innerText = "♫ Jeda Musik";
+  } else {
+    music.pause();
+    button.innerText = "♫ Putar Musik";
+  }
+}
+
+function openLetter() {
+  const letter = document.getElementById("letter");
+
+  letter.style.display =
+    letter.style.display === "block"
+    ? "none"
+    : "block";
+}
+
+function updateCountdown() {
+  const now = new Date();
+  let year = now.getFullYear();
+
+  let target = new Date(year, 1, 23);
+
+  if (now >= target) {
+    target = new Date(year + 1, 1, 23);
+  }
+
+  const diff = target - now;
+
+  const days = Math.floor(diff / 86400000);
+  const hours = Math.floor(diff / 3600000) % 24;
+  const minutes = Math.floor(diff / 60000) % 60;
+  const seconds = Math.floor(diff / 1000) % 60;
+
+  document.getElementById("countdown").innerHTML =
+    days + " hari " +
+    hours + " jam " +
+    minutes + " menit " +
+    seconds + " detik lagi ♡";
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+setInterval(() => {
+  const heart = document.createElement("div");
+
+  heart.className = "floating";
+  heart.innerHTML = Math.random() > 0.5 ? "♡" : "✦";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = "20px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 6000);
+}, 700);
+</script>
+
+</body>
+</html>
